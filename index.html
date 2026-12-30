@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 
-<title>Imperio Pirata 1.32</title>
+<title>Imperio Pirata 1.33</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0;height:100%;overflow:hidden}
@@ -328,7 +328,7 @@ button:active{transform:scale(.96)}
 .daily121 .btn{min-height:56px;font-size:16px}
 .daily121 .dailynote121{font-size:13.5px;line-height:1.5;color:#eef9ff}
 </style>
-<meta name="description" content="Imperio Pirata 1.32: juega en el navegador. La partida se guarda en este dispositivo.">
+<meta name="description" content="Imperio Pirata 1.33: juega en el navegador. La partida se guarda en este dispositivo.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -355,7 +355,7 @@ button:active{transform:scale(.96)}
       <div id="loadmsg">🏴‍☠️ Izando las velas…</div>
     </div>
     <p class="tip" id="loadtip">💡 Toca una parcela cercada pa construir tu primer edificio.</p>
-    <div class="ver">VERSIÓN 1.32 · OFFLINE</div>
+    <div class="ver">VERSIÓN 1.33 · OFFLINE</div>
     <svg class="waves" viewBox="0 0 480 70" preserveAspectRatio="none"><path d="M0 35 Q60 10 120 35 T240 35 T360 35 T480 35 V70 H0Z" fill="#0d87ad"/><path d="M0 50 Q60 28 120 50 T240 50 T360 50 T480 50 V70 H0Z" fill="#0a6d96"/></svg>
   </div>
 
@@ -470,7 +470,7 @@ button:active{transform:scale(.96)}
           <button class="btn red wide" id="resetbtn">🗑️ Empezar de cero</button>
         </div>
       </div>
-      <p class="lead" style="text-align:center">Imperio Pirata Offline · Versión 1.32 3D · Tu isla ciudad vive en su propia islita en el mar libre, lejos de tu isla, con botón pa ir a verla y volver; botón 🌟 Mi mundo a la derecha y botones un poco más chicos; cámara 3D más fluida · Botón 🌟 Mi mundo: personaje femenino o masculino, avatar anime chibi, ropa por partes con camisa de Asta de Black Clover, conjuntos gótico y anime, pelo y accesorios, agrandar y pintar tu casa con ventanas y diseños, mascota que te sigue o se queda en casa, isla ciudad pa construir y vender casas grandes, islas infectadas, misiones, tesoro, cultivos, cocina, vecino, tienda, recoger todo, avisos, modo foto, clima, sonidos y barcos por niveles. Y todo lo de antes: tu personaje camina dentro de la casita, toca un mueble pa usarlo, 🎨 Pintar y 🛋️ Decoración. Casita entera junta con sala-cocina, cuarto, baño y almacén, colores y muebles normalitos de época, isla el doble de grande y simétrica con 50 parcelas, animales, pesca, ciclones y defensas<br>288 islas bot en 24 zonas · 40 tipos de barco · Almacén con límite que crece · Ligero y offline 😂</p>
+      <p class="lead" style="text-align:center">Imperio Pirata Offline · Versión 1.33 3D · Isla un poquito más grande pa que cada casita tenga su propio lugarcito: solar del vecino al este, huerto al oeste y rincón del tesoro, con caminos; vecino 3D con volumen, tócalo en la isla pa hablar con él y hacer su misión del día · Botón 🌟 Mi mundo: personaje femenino o masculino, avatar anime chibi, ropa por partes con camisa de Asta de Black Clover, conjuntos gótico y anime, pelo y accesorios, agrandar y pintar tu casa con ventanas y diseños, mascota que te sigue o se queda en casa, isla ciudad pa construir y vender casas grandes, islas infectadas, misiones, tesoro, cultivos, cocina, vecino, tienda, recoger todo, avisos, modo foto, clima, sonidos y barcos por niveles. Y todo lo de antes: tu personaje camina dentro de la casita, toca un mueble pa usarlo, 🎨 Pintar y 🛋️ Decoración. Casita entera junta con sala-cocina, cuarto, baño y almacén, colores y muebles normalitos de época, isla el doble de grande y simétrica con 50 parcelas, animales, pesca, ciclones y defensas<br>288 islas bot en 24 zonas · 40 tipos de barco · Almacén con límite que crece · Ligero y offline 😂</p>
     </div></section>
   </main>
 
@@ -3842,7 +3842,7 @@ function ship3(x,y,z,scale,yaw,opts,t){
 }
 /* Cámara y dibujo */
 function cam3(yaw,pitch,zoom,fitW,fitH){ return {yaw:yaw,pitch:pitch,zoom:zoom,tx:0,tz:0,ty:0,fitW:fitW||23,fitH:fitH||19.5}; }
-var CAM_ISLAND=cam3(0,0.74,1.5,112,92) /* 1.25: isla el doble; vista inicial al centro, pellizca pa verla entera */, CAM_MAP=cam3(0,0.92,0.94,32,27), CAM_SHIP=cam3(-0.05,0.82,0.78,32,26);
+var CAM_ISLAND=cam3(0,0.74,1.5,126,104) /* 1.25: isla el doble; vista inicial al centro, pellizca pa verla entera */, CAM_MAP=cam3(0,0.92,0.94,32,27), CAM_SHIP=cam3(-0.05,0.82,0.78,32,26);
 CAM_ISLAND.ty=0.5; CAM_MAP.ty=0.2; CAM_SHIP.ty=1.5;
 var PICKS3=[]; var SHADE_CACHE3={}; var LABEL_CACHE3={};
 function project3(cam,w,h){
@@ -4101,7 +4101,7 @@ function islandTerrain3(cx,cz,R,grass,sand,seed){
     }
   }
 }
-function groundY3(x,z){ var r=Math.hypot(x,z)/52; return 0.58-Math.min(0.86,r)*0.42; }
+function groundY3(x,z){ var r=Math.hypot(x,z)/60; return 0.58-Math.min(0.86,r)*0.42; }
 function cloud3(x,y,z,s,t){ /* nubes suaves dibujadas en el fondo de drawScene3 */ }
 
 
@@ -4602,17 +4602,19 @@ var DECOR3=[];
 (function(){
   var plotXZ=PLOTS.map(plotXZ125);
   function free(x,z,d){ return plotXZ.every(function(q){ return Math.hypot(q[0]-x,q[1]-z)>d; }); }
-  var spots=[[-23.75,-14.25],[23.75,-14.25],[-23.75,14.25],[23.75,14.25],[-14.25,-23.75],[14.25,-23.75],[-14.25,23.75],[14.25,23.75],[-33.25,-4.75],[33.25,-4.75],[-33.25,4.75],[33.25,4.75],[-4.75,-33.25],[4.75,-33.25],[-33.25,-23.75],[33.25,-23.75],[-33.25,23.75],[33.25,23.75],[0,-38]];
+  var spots=[[-23.75,-14.25],[23.75,-14.25],[-23.75,14.25],[23.75,14.25],[-14.25,-23.75],[14.25,-23.75],[-14.25,23.75],[14.25,23.75],[-33.25,-4.75],[33.25,-4.75],[-33.25,4.75],[33.25,4.75],[-4.75,-33.25],[4.75,-33.25],[-33.25,-23.75],[33.25,-23.75],[0,-42],[-42,0],[42,0],[-38,32],[38,32],[-38,-32],[38,-32],[-19,42],[19,42],[-19,-42],[19,-42],[0,44]];
   spots.forEach(function(s,i){ if(free(s[0],s[1],3.4))
     DECOR3.push({k:i%3===2?"pine":"palm",x:s[0],z:s[1],s:0.9+rnd3(i*7)*0.45,lean:(rnd3(i*13)-0.5)*0.9,seed:i}); });
-  for(var i=0;i<260;i++){ var a=rnd3(i*31)*Math.PI*2, r=3.0+rnd3(i*17)*38;
+  var lugares133=[[38,19],[-38,19],[38,-19],[-38,-19]];
+  for(var i=0;i<320;i++){ var a=rnd3(i*31)*Math.PI*2, r=3.0+rnd3(i*17)*47;
     var x=Math.cos(a)*r,z=Math.sin(a)*r;
     if(!free(x,z,2.6)) continue;
+    if(lugares133.some(function(q){ return Math.hypot(q[0]-x,q[1]-z)<7; })) continue;
     DECOR3.push({k:i%5===0?"flower":(i%7===0?"rock":"tuft"),x:x,z:z,s:0.7+rnd3(i*3)*0.8,seed:i}); }
 })();
 function buildIslandScene3(t){
   cloud3(-8,8.6,-9,1.25,t); cloud3(6.5,9.6,-11,1.6,t+40); cloud3(11,7.8,-4,0.95,t+80);
-  islandTerrain3(0,0,52,["#5cb85c","#54ad54","#66c266","#4fa34f"],"#f2d894",5);
+  islandTerrain3(0,0,60,["#5cb85c","#54ad54","#66c266","#4fa34f"],"#f2d894",5);
   /* calles de la cuadrícula: unen parcelas vecinas con el mismo espacio */
   var plotXZ2=PLOTS.map(plotXZ125);
   for(var pi2=0;pi2<plotXZ2.length;pi2++) for(var pj2=pi2+1;pj2<plotXZ2.length;pj2++){
@@ -4637,8 +4639,8 @@ function buildIslandScene3(t){
              [d.x+Math.cos(ga)*0.14*d.s,y+0.46*d.s,d.z+Math.sin(ga)*0.14*d.s]],"#3da34f"); } }
   });
   /* rocas en el agua */
-  rock3(-55.8,-0.7,24.4,1.1,"#7d8b91",31); rock3(56.3,-0.8,-22.2,1.3,"#7d8b91",47);
-  rock3(48.1,-0.9,41.4,0.9,"#8c9aa0",59); rock3(-48.1,-0.9,-41.4,0.9,"#8c9aa0",61);
+  rock3(-64.5,-0.7,28,1.1,"#7d8b91",31); rock3(65,-0.8,-25.5,1.3,"#7d8b91",47);
+  rock3(55.5,-0.9,47.5,0.9,"#8c9aa0",59); rock3(-55.5,-0.9,-47.5,0.9,"#8c9aa0",61);
   /* parcelas y edificios */
   PLOTS.forEach(function(p){
     var x=p.wx, z=p.wz, y=groundY3(x,z);
@@ -4684,10 +4686,10 @@ function buildIslandScene3(t){
       sph3(mx+0.72,my+0.28,mz+0.55,0.2,"#ffd75e",0.9,8);
     }
     if(sy.defenseLv>0){
-      var wr=46.5,wh=0.55+Math.min(5,sy.defenseLv)*0.14;
+      var wr=53.5,wh=0.55+Math.min(5,sy.defenseLv)*0.14;
       for(var wi=0;wi<64;wi++){
         var wa=wi/64*Math.PI*2, wx2=Math.cos(wa)*wr, wz2=Math.sin(wa)*wr;
-        if(wz2>40&&Math.abs(wx2)<4.2) continue;
+        if(wz2>46&&Math.abs(wx2)<4.2) continue;
         box3(wx2,groundY3(wx2,wz2)-0.05,wz2,4.4,wh,0.42,"#9b8a72",-wa+Math.PI/2);
         if(wi%3===0) cone3(wx2,groundY3(wx2,wz2)+wh,wz2,0.2,0.5,"#c9d4d8",7);
       }
@@ -4696,7 +4698,7 @@ function buildIslandScene3(t){
   drawDecor18(t);
   drawVida123(t);
   /* tu barco fondeado */
-  ship3(41,-0.32,35,0.72,-0.7,{sail:v18().flag.sail,flag:v18().flag.color,level:S.ship.level,phase:1},t);
+  ship3(48,-0.32,41,0.72,-0.7,{sail:v18().flag.sail,flag:v18().flag.color,level:S.ship.level,phase:1},t);
 }
 
 
@@ -4982,10 +4984,12 @@ function init3D(){
     var p=pickAt3(x,y);
     if(p&&p.id==="vida:avatar"){ buzz(20); openVida123("avatar"); return; }
     if(p&&p.id==="vida:animales"){ buzz(20); openVida123("animales"); return; }
+    if(p&&p.id==="vida:vecino"){ buzz(20); islandWalkTo130(38,24.5);
+      scrollNeighbor133=1; openMundo131("aventura"); return; }
     if(p){ buzz(20); openPlot(p.id); return; }
     var dest=screenToIsland123(x,y);
     islandWalkTo130(dest.x,dest.z); buzz(15); save();
-  },{pan:true,panX:95,panZ:62,panK:0.27,minZoom:0.5,maxZoom:4.2});
+  },{pan:true,panX:108,panZ:72,panK:0.27,minZoom:0.5,maxZoom:4.2});
   var mc=$("mapcanvas");
   if(mc) attachCam3(mc,CAM_MAP,function(x,y){
     var p=pickAt3(x,y);
@@ -5228,6 +5232,8 @@ function islandBlockers130(){
    else list.push({x:p.wx,z:p.wz,r:1.55}); });
  var v=S.vida123;
  if(v&&v.animals&&v.animals.corral>0) list.push({x:-23.75,z:0,r:3.5});
+ list.push({x:38,z:19,r:2.9});   /* casita del vecino, en su solar */
+ list.push({x:-38,z:19,r:3.4});  /* huerto, en su lugarcito */
  if(v&&v.def){
    if(v.def.vigia>0) list.push({x:23.75,z:-14.25,r:1.35});
    if(v.def.boveda>0) list.push({x:4.75,z:-4.75,r:1.35});
@@ -5238,7 +5244,7 @@ function islandBlockers130(){
    list.push({x:d.x,z:d.z,r:0.85}); });
  return list; }
 function islandBlocked130(x,z,pad,blockers){
- if(Math.hypot(x,z)>47) return true;
+ if(Math.hypot(x,z)>55) return true;
  var list=blockers||islandBlockers130();
  for(var i=0;i<list.length;i++){ var b=list[i];
    if(Math.hypot(b.x-x,b.z-z)<b.r+(pad||0)) return true; }
@@ -5253,7 +5259,7 @@ function islandFreeNear130(tx,tz,blockers){
 function islandPathTo130(tx,tz){
  var av=vida123().avatar,blockers=islandBlockers130();
  var goal=islandFreeNear130(tx,tz,blockers); if(!goal) return [];
- var step=1.9,x0=-47.5,z0=-47.5,n=51;
+ var step=1.9,x0=-55.1,z0=-55.1,n=59;
  function idx(cx,cz){ return cz*n+cx; }
  function cell(x,z){ return [Math.max(0,Math.min(n-1,Math.round((x-x0)/step))),
                              Math.max(0,Math.min(n-1,Math.round((z-z0)/step)))]; }
@@ -6728,7 +6734,7 @@ function defaultMundo131(){ return {
  city:{level:0,houses:0,lastCollect:Date.now()},
  infected:{},missions:{},treasure:{pieces:0,dug:0},
  crops:[null,null,null,null,null,null],cropInv:0,cooked:0,
- neighbor:{rel:10,lastTalk:"",lastGift:"",lastHelp:""},
+ neighbor:{rel:10,lastTalk:"",lastGift:"",lastHelp:"",questDay:"",questDone:0,questStreak:0},
  noticesOn:1,notices:[],weather:"auto",soundPack:0,photoFilter:0,
  shopDay:"",shopBought:{},collects:0}; }
 function mundo131(){
@@ -6762,6 +6768,23 @@ function cityIncome131(){ var m=mundo131();
  var mins=Math.max(0,(Date.now()-m.city.lastCollect)/60000);
  return Math.floor(m.city.houses*(14+m.city.level*8)*Math.min(mins,720)); }
 function cropReady131(c){ return c&&Date.now()>=c.readyAt; }
+/* misión diaria del vecino: cada día pide otra cosa */
+var NEIGHBOR_QUESTS133=[
+ {icon:"🪵",name:"Leña pa su cocina",ask:"¿Me traes 250 de madera? Se me acabó la leña.",
+  cost:{wood:250},reward:{gold:650},thanks:"¡Gracias, vecino! Hoy se cocina rico."},
+ {icon:"🍖",name:"Comida pa su familia",ask:"¿Me traes 200 de comida? Vienen mis primos a comer.",
+  cost:{food:200},reward:{gold:550},thanks:"¡Salvaste la comida, Capitán!"},
+ {icon:"🐟",name:"Pescado fresco",ask:"¿Me traes 2 peces del muelle? Te los pago bien.",
+  cost:{fish:2},reward:{gems:4,gold:300},thanks:"¡Qué pescado más fresco, gracias!"}];
+function neighborQuest133(){
+ var day=Math.floor(Date.now()/86400000);
+ return NEIGHBOR_QUESTS133[day%NEIGHBOR_QUESTS133.length]; }
+function neighborQuestReady133(q){
+ if(q.cost.wood&&S.res.wood<q.cost.wood) return false;
+ if(q.cost.food&&S.res.food<q.cost.food) return false;
+ if(q.cost.fish){ var v=vida123();
+   if(v.fish.inv.comun+v.fish.inv.raro+v.fish.inv.legendario<q.cost.fish) return false; }
+ return true; }
 function missions131(){ var m=mundo131(),v=vida123();
  var list=[
   {id:"walk",icon:"🚶",name:"Camina por tu isla",desc:"Toca el suelo y muévete",done:true,reward:{gold:250}},
@@ -6935,20 +6958,71 @@ drawVida123=function(t){
  /* mascota que te sigue (si no se quedó en casa) */
  if(m.pet.type>=0&&m.pet.follow&&!m.pet.inHouse)
    drawPet131(av.x-2.1*av.dir,av.z+1.5,t,1.15);
- /* vecino y su casita */
- var nx=14.25,nz=23.75,ny=groundY3(nx,nz);
- box3(nx,ny,nz,3.4,2.2,2.8,"#ffe9b0"); roof3(nx,ny+2.2,nz,3.9,1.1,3.3,"#146b6b",0);
- box3(nx,ny+0.65,nz+1.42,0.8,1.3,0.1,"#5c3a1a");
- box3(nx-1.05,ny+1.25,nz+1.42,0.62,0.62,0.08,"#bfe6f5");
- box3(nx+1.05,ny+1.25,nz+1.42,0.62,0.62,0.08,"#bfe6f5");
- var wx2=nx+3.1+Math.sin(t*0.6)*0.8,wz2=nz+2.6;
- with3(grp3(wx2,groundY3(wx2,wz2)+0.12,wz2,0,0,1.3),function(){
-   box3(0,0.55,0,0.66,0.72,0.42,"#146b6b");
-   sph3(0,1.55,0,0.34,"#d99a63",1.05,9);
-   sph3(0,1.82,-0.05,0.35,"#3a2a1a",0.7,9);
-   tube3([-0.15,0.55,0],[-0.15,0.05,0],0.1,"#5c4630",6);
-   tube3([0.15,0.55,0],[0.15,0.05,0],0.1,"#5c4630",6);
-   tube3([0.38,1.15,0],[0.62,1.55+Math.sin(t*4)*0.12,0],0.09,"#146b6b",6); });
+ /* vecino y su casita, en su propio solar al este (1.33) */
+ var nx=38,nz=19,ny=groundY3(nx,nz);
+ /* camino desde la cuadrícula hasta su solar */
+ for(var pk2=0;pk2<8;pk2++){ var pf=pk2/8,px2=28.5+(nx-28.5)*pf;
+   disc3(px2,groundY3(px2,nz)+0.07,nz,1.05,"#e8cf96",10,0.9); }
+ disc3(nx,ny+0.08,nz+0.6,5.6,"#d9c98f",22,0.92);
+ disc3(nx,ny+0.13,nz+0.6,4.7,"#79c96a",20,0.9);
+ /* cerca bajita del solar, con hueco de entrada al frente */
+ for(var fi2=-4;fi2<=4;fi2++){ if(fi2===0) continue;
+   box3(nx+fi2*1.15,groundY3(nx+fi2*1.15,nz+5.4),nz+5.4,0.14,0.78,0.14,"#96602e"); }
+ box3(nx-2.9,groundY3(nx-2.9,nz+5.4)+0.52,nz+5.4,4.6,0.1,0.09,"#b07a3f");
+ box3(nx+2.9,groundY3(nx+2.9,nz+5.4)+0.52,nz+5.4,4.6,0.1,0.09,"#b07a3f");
+ palm3(nx-4.4,groundY3(nx-4.4,nz-2.6),nz-2.6,1.1,0.45,t,21);
+ palm3(nx+4.4,groundY3(nx+4.4,nz-2.6),nz-2.6,1.0,-0.4,t,23);
+ /* su casita con volumen: paredes, portal, chimenea y flores */
+ box3(nx,ny+0.14,nz,3.8,2.4,3.1,"#ffe9b0"); roof3(nx,ny+2.54,nz,4.4,1.25,3.7,"#146b6b",0);
+ box3(nx,ny+0.14,nz+1.95,3.4,0.16,0.9,"#cbb27e");
+ [[-1.55,2.3],[1.55,2.3]].forEach(function(pp){
+   tube3([nx+pp[0],ny+0.14,nz+pp[1]],[nx+pp[0],ny+1.85,nz+pp[1]],0.09,"#96602e",7); });
+ box3(nx,ny+1.85,nz+2.05,3.7,0.14,1.15,"#1a8585");
+ box3(nx+1.25,ny+2.9,nz-0.8,0.55,1.15,0.55,"#9b8a72");
+ sph3(nx+1.25,ny+4.25+Math.sin(t*1.6)*0.08,nz-0.8,0.3,"#ffffff",0.75,8);
+ box3(nx,ny+0.8,nz+1.57,0.85,1.45,0.1,"#5c3a1a");
+ sph3(nx+0.28,ny+1.45,nz+1.66,0.07,"#ffc93c",1,7);
+ box3(nx-1.2,ny+1.4,nz+1.57,0.68,0.68,0.08,"#bfe6f5");
+ box3(nx+1.2,ny+1.4,nz+1.57,0.68,0.68,0.08,"#bfe6f5");
+ box3(nx-1.92,ny+1.4,nz,0.08,0.68,0.68,"#bfe6f5");
+ box3(nx+1.92,ny+1.4,nz,0.08,0.68,0.68,"#bfe6f5");
+ [[-2.2,2.5],[-1.7,2.9],[2.2,2.5],[1.7,2.9]].forEach(function(pp,i){
+   sph3(nx+pp[0],groundY3(nx+pp[0],nz+pp[1])+0.32,nz+pp[1],0.17,
+     ["#ff8ab0","#ffd75e","#ff8a6b","#f78fb8"][i],0.85,7); });
+ crate3(nx-2.9,groundY3(nx-2.9,nz+1.2)+0.1,nz+1.2,0.62,0.3);
+ barrel3(nx+2.9,groundY3(nx+2.9,nz+1.2)+0.1,nz+1.2,0.95);
+ /* el vecino, 3D con volumen de verdad, saludando en su portal */
+ var wx2=nx+Math.sin(t*0.45)*1.6,wz2=nz+3.6,wy2=groundY3(wx2,wz2)+0.12;
+ pick3(wx2,wy2+1.9,wz2,"vida:vecino",72);
+ pick3(nx,ny+1.6,nz,"vida:vecino",66);
+ var wave=Math.sin(t*4.5)*0.16,bobN=Math.abs(Math.sin(t*2.2))*0.05;
+ with3(grp3(wx2,wy2,wz2,0,0,1.9),function(){
+   /* piernas y botas */
+   tube3([-0.17,0.62+bobN,0],[-0.19,0.08,0.02],0.12,"#5c4630",7);
+   tube3([0.17,0.62+bobN,0],[0.19,0.08,-0.02],0.12,"#5c4630",7);
+   box3(-0.19,0,0.05,0.3,0.15,0.44,"#2b1c10");
+   box3(0.19,0,0.01,0.3,0.15,0.44,"#2b1c10");
+   /* cuerpo con barriga, cinturón y camisa */
+   sph3(0,0.92+bobN,0.05,0.42,"#146b6b",1.12,10);
+   box3(0,0.6+bobN,0,0.78,0.18,0.52,"#5c3a1a");
+   box3(0,0.62+bobN,0.27,0.2,0.14,0.06,"#ffc93c");
+   box3(0,1.08+bobN,0.34,0.36,0.34,0.06,"#f4ead2");
+   /* brazo izquierdo bajado y derecho saludando */
+   tube3([-0.44,1.24+bobN,0],[-0.62,0.74+bobN,0.06],0.11,"#146b6b",7);
+   sph3(-0.63,0.7+bobN,0.07,0.12,"#d99a63",1,7);
+   tube3([0.44,1.24+bobN,0],[0.74,1.72+bobN+wave,0.1],0.11,"#146b6b",7);
+   sph3(0.76,1.78+bobN+wave,0.11,0.13,"#d99a63",1,7);
+   /* cabeza: orejas, nariz, ojos, barba, pelo y bandana */
+   sph3(0,1.72+bobN,0,0.37,"#d99a63",1.05,11);
+   sph3(-0.37,1.72+bobN,0,0.1,"#d99a63",0.8,7);
+   sph3(0.37,1.72+bobN,0,0.1,"#d99a63",0.8,7);
+   sph3(0,1.68+bobN,0.36,0.09,"#c9854f",1,7);
+   sph3(-0.14,1.78+bobN,0.33,0.05,"#222",1,6);
+   sph3(0.14,1.78+bobN,0.33,0.05,"#222",1,6);
+   sph3(0,1.46+bobN,0.24,0.24,"#3a2a1a",0.85,9);
+   sph3(0,1.94+bobN,-0.07,0.38,"#3a2a1a",0.72,10);
+   cyl3(0,1.96+bobN,0,0.41,0.39,0.2,"#c23a1e",12);
+   box3(-0.44,1.7+bobN,-0.12,0.15,0.44,0.2,"#c23a1e"); });
  /* isla ciudad: su propia islita en el mar libre, lejos de tu isla
     (antes estaba pegada a la esquina y se veía fea) */
  if(m.city.level>0){
@@ -6975,9 +7049,18 @@ drawVida123=function(t){
    tube3([cx2+19.4,cy2+0.3,cz2],[cx2+19.4,cy2+3.1,cz2],0.09,"#5c3a1a",6);
    face3([[cx2+19.4,cy2+3.0,cz2],[cx2+19.4,cy2+0.7,cz2],[cx2+21.1,cy2+0.9,cz2]],"#f4ead2");
  }
- /* cultivos */
- var gx=-14.25,gz=23.75;
- disc3(gx,groundY3(gx,gz)+0.13,gz,4.6,"#7a4b22",18,0.85);
+ /* cultivos: huerto en su propio lugarcito al oeste (1.33) */
+ var gx=-38,gz=19;
+ for(var pk3=0;pk3<8;pk3++){ var pf3=pk3/8,px3=-28.5+(gx+28.5)*pf3;
+   disc3(px3,groundY3(px3,gz)+0.07,gz,1.05,"#e8cf96",10,0.9); }
+ disc3(gx,groundY3(gx,gz)+0.08,gz+0.6,5.6,"#d9c98f",22,0.92);
+ disc3(gx,groundY3(gx,gz)+0.13,gz+0.6,4.9,"#7a4b22",20,0.9);
+ palm3(gx-4.4,groundY3(gx-4.4,gz-2.6),gz-2.6,1.0,-0.45,t,25);
+ palm3(gx+4.4,groundY3(gx+4.4,gz-2.6),gz-2.6,1.1,0.4,t,27);
+ for(var fi3=-4;fi3<=4;fi3++){ if(fi3===0) continue;
+   box3(gx+fi3*1.15,groundY3(gx+fi3*1.15,gz+5.4),gz+5.4,0.14,0.78,0.14,"#96602e"); }
+ box3(gx-2.9,groundY3(gx-2.9,gz+5.4)+0.52,gz+5.4,4.6,0.1,0.09,"#b07a3f");
+ box3(gx+2.9,groundY3(gx+2.9,gz+5.4)+0.52,gz+5.4,4.6,0.1,0.09,"#b07a3f");
  m.crops.forEach(function(c,i){
    var px=gx-2.6+(i%3)*2.6,pz=gz-1.5+Math.floor(i/3)*3,py=groundY3(px,pz);
    box3(px,py+0.05,pz,2.0,0.22,2.0,"#5c3a1a");
@@ -6989,8 +7072,15 @@ drawVida123=function(t){
          c.kind===0?"#ffd75e":c.kind===1?"#ffae2e":c.kind===2?"#a61e3c":"#57a773",1,7); }
      if(ready) sph3(px,py+2.0+Math.sin(t*4+i)*0.12,pz,0.17,"#ffd75e",1,7); }
  });
- /* tesoro: la X */
- if(m.treasure.pieces>=3){ var tx2=23.75,tz2=23.75,ty=groundY3(tx2,tz2);
+ /* rincón del tesoro al noreste y claro simétrico al noroeste (1.33) */
+ [[38,-19],[-38,-19]].forEach(function(q,qi){
+   disc3(q[0],groundY3(q[0],q[1])+0.08,q[1],5.2,"#d9c98f",20,0.9);
+   disc3(q[0],groundY3(q[0],q[1])+0.13,q[1],4.3,"#79c96a",18,0.88);
+   palm3(q[0]-3.9,groundY3(q[0]-3.9,q[1]-2.2),q[1]-2.2,1.05,qi?0.45:-0.45,t,31+qi*2);
+   palm3(q[0]+3.9,groundY3(q[0]+3.9,q[1]-2.2),q[1]-2.2,0.95,qi?-0.4:0.4,t,33+qi*2);
+   rock3(q[0]+(qi?-2.6:2.6),groundY3(q[0],q[1])+0.1,q[1]+2.4,0.55,"#8c9aa0",41+qi); });
+ /* tesoro: la X, en su rincón */
+ if(m.treasure.pieces>=3){ var tx2=38,tz2=-19,ty=groundY3(tx2,tz2);
    box3(tx2,ty+0.25,tz2,1.7,0.16,0.4,"#e84e2e",0.7);
    box3(tx2,ty+0.25,tz2,1.7,0.16,0.4,"#e84e2e",-0.7);
    sph3(tx2,ty+1.3+Math.sin(t*3)*0.15,tz2,0.24,"#ffd75e",1,8); }
@@ -7079,7 +7169,7 @@ var _openVidaOrig131=openVida123;
 openVida123=function(sec){ _openVidaOrig131(sec); drawAvatarPreview131(); };
 
 /* ---------- Panel Mi mundo ---------- */
-var mundoTab131="personaje";
+var mundoTab131="personaje",scrollNeighbor133=0;
 function itemBtn131(kind,i,arr){
  var m=mundo131(),it=arr[i],owned=it[2]===0||m.owned[kind+i];
  var cur=m[kind]===i;
@@ -7222,13 +7312,22 @@ function openMundo131(tab){
        +' · da ⚡+'+r[3].energy+(r[3].gold?" 🪙+"+r[3].gold:"")+'</p>'
        +'<div class="sheetbtns"><button class="btn wide" data-m131="cook:'+i+'">'+r[0]+' Cocinar '+r[1]+'</button></div>'; }).join("")
    +'</div>'
-   +'<div class="vidacard123"><h4>👋 Tu vecino</h4>'
-   +'<p>El de la casita verde de tu isla te saluda con la mano. Relación: ❤️ <b>'+m.neighbor.rel+'/100</b></p>'
+   +'<div class="vidacard123" id="neighborcard133"><h4>👋 Tu vecino</h4>'
+   +'<p>El de la casita verde, en su solar al este de tu isla. <b>Tócalo en la isla</b> y tu personaje camina hasta él. Relación: ❤️ <b>'+m.neighbor.rel+'/100</b>'
+   +(m.neighbor.questStreak?' · 🔥 racha de favores: <b>'+m.neighbor.questStreak+'</b>':'')+'</p>'
    +'<div class="vidabar123"><i style="width:'+m.neighbor.rel+'%"></i></div>'
+   +(function(){ var q=neighborQuest133(),today=new Date().toDateString();
+       if(m.neighbor.questDay===today)
+         return '<p>✅ <b>Misión de hoy hecha.</b> Mañana te pide otra cosa.</p>';
+       return '<p>'+q.icon+' <b>Misión de hoy: '+q.name+'</b><br>«'+q.ask+'»<br>Premio: <b>'+lootText(q.reward)+'</b> · ❤️ +12</p>'
+        +'<div class="sheetbtns"><button class="btn wide" data-m131="neighborquest" '
+        +(neighborQuestReady133(q)?"":"disabled")+'>'+q.icon+' Cumplir su misión</button></div>'
+        +(neighborQuestReady133(q)?"":'<p>Todavía no tienes lo que pide.</p>'); })()
    +'<div class="vidagrid123">'
    +'<button class="btn" data-m131="neighbortalk">💬 Hablar</button>'
    +'<button class="btn blue" data-m131="neighborgift">🎁 Regalar · 🪙 100</button>'
    +'<button class="btn blue wide" data-m131="neighborhelp">🤝 Ayudarle en su casa</button>'
+   +'<button class="btn blue wide" data-m131="neighborgo">📍 Ir a ver a mi vecino</button>'
    +'</div></div>'
    +'<div class="vidacard123"><h4>🛒 Tienda pirata</h4><div class="sheetbtns">'
    +'<button class="btn wide" data-m131="shop:wood">🪵 500 madera · 💎 5</button>'
@@ -7270,7 +7369,10 @@ function openMundo131(tab){
  h+='</div>';
  var sh=$("sheet"),oldScroll=sh?sh.scrollTop:0;
  openSheet(h);
- if(sh) sh.scrollTop=oldScroll;
+ if(scrollNeighbor133){ scrollNeighbor133=0;
+   setTimeout(function(){ var c=$("neighborcard133");
+     if(c) c.scrollIntoView({block:"start"}); },30); }
+ else if(sh) sh.scrollTop=oldScroll;
  Array.prototype.forEach.call(document.querySelectorAll("[data-mtab131]"),function(el){
    el.addEventListener("click",function(){ buzz(15); openMundo131(el.getAttribute("data-mtab131")); }); });
  Array.prototype.forEach.call(document.querySelectorAll("[data-m131]"),function(el){
@@ -7279,7 +7381,9 @@ function openMundo131(tab){
  var pn=$("petname131");
  if(pn) pn.addEventListener("input",function(){ mundo131().pet.name=pn.value.trim().slice(0,16); save(); });
 }
-function mundoDone131(msg){ if(msg) toast(msg); buzz(30); save(); renderAll(); openMundo131(mundoTab131); }
+function mundoDone131(msg){ if(msg) toast(msg); buzz(30); save(); renderAll();
+ if(mundoTab131==="aventura"&&msg&&msg.indexOf("👋")>=0) scrollNeighbor133=1;
+ openMundo131(mundoTab131); }
 function mundoAction131(a){
  var m=mundo131(),v=vida123(),parts=a.split(":");
  if(a==="gender:f"||a==="gender:m"){ m.gender=parts[1]; snd131(); mundoDone131(m.gender==="f"?"👩 Personaje femenino":"👨 Personaje masculino"); return; }
@@ -7398,9 +7502,29 @@ function mundoAction131(a){
    if(r[3].gold) gainRes({gold:r[3].gold});
    m.cooked++; snd131();
    mundoDone131(r[0]+" "+r[1]+" listo: ⚡ energía "+Math.round(v.house.energy)+"/100"); return; }
+ if(a==="neighborquest"){ var q=neighborQuest133(),todayQ=new Date().toDateString();
+   if(m.neighbor.questDay===todayQ){ toast("✅ Ya hiciste su misión de hoy"); return; }
+   if(!neighborQuestReady133(q)){ toast("Todavía no tienes lo que pide"); return; }
+   if(q.cost.wood) S.res.wood-=q.cost.wood;
+   if(q.cost.food) S.res.food-=q.cost.food;
+   if(q.cost.fish){ var need=q.cost.fish;
+     ["comun","raro","legendario"].forEach(function(k){
+       var take=Math.min(need,v.fish.inv[k]); v.fish.inv[k]-=take; need-=take; }); }
+   var ayer=new Date(Date.now()-86400000).toDateString();
+   m.neighbor.questStreak=(m.neighbor.questDay===ayer?m.neighbor.questStreak+1:1);
+   m.neighbor.questDay=todayQ; m.neighbor.questDone++;
+   m.neighbor.rel=Math.min(100,m.neighbor.rel+12);
+   gainRes(q.reward); snd131("coin");
+   notice131("👋 Misión del vecino hecha: +"+lootText(q.reward));
+   mundoDone131("👋 Vecino: «"+q.thanks+"» +"+lootText(q.reward)+" ❤️ "+m.neighbor.rel); return; }
+ if(a==="neighborgo"){ closeSheet(true); islandWalkTo130(38,24.5);
+   CAM_ISLAND.tx=38; CAM_ISLAND.tz=21; CAM_ISLAND.zoom=2.8;
+   toast("👋 Tu vecino te espera en su solar"); save(); renderAll(); return; }
  if(a==="neighbortalk"){ var today=new Date().toDateString();
    var lines=["¡Buen día, Capitán! Tu isla se ve preciosa.","¿Viste el clima? ¡Qué día pa navegar!",
-     "Tu mascota es una monada.","Si necesitas algo, aquí estoy, vecino."];
+     "Tu mascota es una monada.","Si necesitas algo, aquí estoy, vecino.",
+     "Mi casita quedó preciosa en su solar, ¿verdad?","¿Ya viste tu huerto? Va creciendo.",
+     "Cuando quieras, te invito un café en mi portal."];
    if(m.neighbor.lastTalk!==today){ m.neighbor.lastTalk=today;
      m.neighbor.rel=Math.min(100,m.neighbor.rel+4); }
    mundoDone131("👋 Vecino: «"+lines[Math.floor(Math.random()*lines.length)]+"» ❤️ "+m.neighbor.rel); return; }
