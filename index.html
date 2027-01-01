@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 
-<title>Imperio Pirata 1.33</title>
+<title>Imperio Pirata 1.34</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0;height:100%;overflow:hidden}
@@ -102,6 +102,9 @@ button:active{transform:scale(.96)}
 #collectall{position:absolute;right:12px;bottom:14px;z-index:8;background:linear-gradient(180deg,#ffd75e,#ffae2e);color:#5c3a05;font-weight:900;
   font-size:13px;border-radius:99px;padding:9px 13px;box-shadow:0 7px 15px rgba(0,0,0,.4);border:2px solid #fff3cf;display:none}
 #collectall.on{display:block}
+#upgradeall134{position:absolute;right:12px;bottom:170px;z-index:9;background:linear-gradient(180deg,#57d977,#1d9e57);color:#063d1e;font-weight:900;
+  font-size:13px;border-radius:99px;padding:10px 14px;box-shadow:0 5px 0 #0f6b39,0 10px 18px rgba(0,0,0,.4);border:2px solid #eaffea;min-height:44px}
+#upgradeall134.grey134{background:linear-gradient(180deg,#9aa39b,#6e7a72);color:#2b3330;box-shadow:none;border-color:#cfd8dc}
 
 /* Mapa / tarjetas */
 #mapview{background:linear-gradient(180deg,#083c5e,#0a6d96)}
@@ -328,7 +331,7 @@ button:active{transform:scale(.96)}
 .daily121 .btn{min-height:56px;font-size:16px}
 .daily121 .dailynote121{font-size:13.5px;line-height:1.5;color:#eef9ff}
 </style>
-<meta name="description" content="Imperio Pirata 1.33: juega en el navegador. La partida se guarda en este dispositivo.">
+<meta name="description" content="Imperio Pirata 1.34: juega en el navegador. La partida se guarda en este dispositivo.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -355,7 +358,7 @@ button:active{transform:scale(.96)}
       <div id="loadmsg">🏴‍☠️ Izando las velas…</div>
     </div>
     <p class="tip" id="loadtip">💡 Toca una parcela cercada pa construir tu primer edificio.</p>
-    <div class="ver">VERSIÓN 1.33 · OFFLINE</div>
+    <div class="ver">VERSIÓN 1.34 · OFFLINE</div>
     <svg class="waves" viewBox="0 0 480 70" preserveAspectRatio="none"><path d="M0 35 Q60 10 120 35 T240 35 T360 35 T480 35 V70 H0Z" fill="#0d87ad"/><path d="M0 50 Q60 28 120 50 T240 50 T360 50 T480 50 V70 H0Z" fill="#0a6d96"/></svg>
   </div>
 
@@ -388,6 +391,7 @@ button:active{transform:scale(.96)}
         </div>
         <button id="vidabtn123">🏝️ Vida en la isla</button>
         <button id="collectall">🧺 Recoger todo</button>
+        <button id="upgradeall134">📈 Mejorar todo</button>
       </div>
     </section>
 
@@ -404,7 +408,7 @@ button:active{transform:scale(.96)}
     <!-- BARCO -->
     <section class="view" id="shipview"><div class="scroll">
       <h2>⛵ Tu flota</h2>
-      <p class="lead">El <b id="shipowner">Perla Negra</b> manda. Hay <b>40 tipos de barco</b> comprables y mejorables, cada uno con su aspecto 3D. Hasta <b>80 barcos</b> de tu flota navegan en <b>filas ordenadas</b> junto a él y todos suman poder.</p>
+      <p class="lead">El <b id="shipowner">Perla Negra</b> manda. Hay <b>80 tipos de barco</b> comprables y mejorables, cada uno con su aspecto 3D y su adorno propio. Hasta <b>80 barcos</b> de tu flota navegan en <b>filas ordenadas</b> junto a él y todos suman poder.</p>
       <div id="shipbig"><div id="shipcanvas"></div><div class="camh">👆 Arrastra pa girar tu barco 3D</div></div>
       <div class="statgrid" id="shipstats"></div>
       <div class="card" id="shipcard"></div>
@@ -453,7 +457,7 @@ button:active{transform:scale(.96)}
         4️⃣ En el Mapa 🗺️ ataca islas bot y roba su botín.<br>
         5️⃣ Mejora la Casa del Capitán para subir el título de tu isla.<br>
         6️⃣ Todo es 3D: arrastra pa girar la cámara y pellizca pa acercar.<br>
-        7️⃣ En Flota ⛵ hay 40 tipos de barco: compra y mejora, se ven en 3D y suman poder. Ganar recursos ahora cuesta más: produce, comercia y saquea con cabeza.<br>
+        7️⃣ En Flota ⛵ hay 80 tipos de barco: compra y mejora, se ven en 3D y suman poder. En la isla, 📈 Mejorar todo sube tus edificios con los materiales que te alcancen, parcial y con resumen antes de pagar; si no alcanza pa ninguno, sale en gris. El cofre de Eventos 🎉 da su premio más el 10% de tus materiales actuales, con las cantidades escritas. Ganar recursos ahora cuesta más: produce, comercia y saquea con cabeza.<br>
         8️⃣ En Imperio 👑 están la moral y el ron, taberna, herrería, mina, cultivos, pesca, habilidades, equipamiento, loro y mono, reputación, abordaje, munición, personalidades bot, tributo, colonias, defensas, ataques bot, tesoros, cuevas, reliquias, cofres con llave, espías, rutas, mercado negro, contrabando, banco, subastas, historial de precios, misiones diarias/semanales, logros, investigación, prestigio, dificultad, temporada y diplomacia.<br>
         9️⃣ En Comercio 🤝 vende y compra a los bots con precios que cambian, y pacta alianzas: ayudan con poder y precios, pero si la confianza baja pueden traicionarte y robarte oro.<br>
         🔟 En Imperio 👑 → 🌊 Aventura están las 20 ideas nuevas: clima por zona, formaciones, tripulación con oficios, tu barco propio, vender/fusionar dorados, Kraken y jefes, campaña, liga semanal, escoltas, carteles, buceo, isla misteriosa, carga de lujo, asedios, decoración simétrica, edificios que cambian al subir, día y noche, bandera y velas tuyas y código de imperio pa comparar sin internet.<br>
@@ -470,7 +474,7 @@ button:active{transform:scale(.96)}
           <button class="btn red wide" id="resetbtn">🗑️ Empezar de cero</button>
         </div>
       </div>
-      <p class="lead" style="text-align:center">Imperio Pirata Offline · Versión 1.33 3D · Isla un poquito más grande pa que cada casita tenga su propio lugarcito: solar del vecino al este, huerto al oeste y rincón del tesoro, con caminos; vecino 3D con volumen, tócalo en la isla pa hablar con él y hacer su misión del día · Botón 🌟 Mi mundo: personaje femenino o masculino, avatar anime chibi, ropa por partes con camisa de Asta de Black Clover, conjuntos gótico y anime, pelo y accesorios, agrandar y pintar tu casa con ventanas y diseños, mascota que te sigue o se queda en casa, isla ciudad pa construir y vender casas grandes, islas infectadas, misiones, tesoro, cultivos, cocina, vecino, tienda, recoger todo, avisos, modo foto, clima, sonidos y barcos por niveles. Y todo lo de antes: tu personaje camina dentro de la casita, toca un mueble pa usarlo, 🎨 Pintar y 🛋️ Decoración. Casita entera junta con sala-cocina, cuarto, baño y almacén, colores y muebles normalitos de época, isla el doble de grande y simétrica con 50 parcelas, animales, pesca, ciclones y defensas<br>288 islas bot en 24 zonas · 40 tipos de barco · Almacén con límite que crece · Ligero y offline 😂</p>
+      <p class="lead" style="text-align:center">Imperio Pirata Offline · Versión 1.34 3D · 80 estilos de barco (40 nuevos: Colosos, Profundos, Celestes, Míticos y Supremos, cada uno 3D con su adorno), botón 📈 Mejorar todo edificios parcial con los materiales que te alcancen y resumen antes de pagar, y cofre con +10% de tus materiales actuales enseñando las cantidades · Botón 🌟 Mi mundo: personaje femenino o masculino, avatar anime chibi, ropa por partes con camisa de Asta de Black Clover, conjuntos gótico y anime, pelo y accesorios, agrandar y pintar tu casa con ventanas y diseños, mascota que te sigue o se queda en casa, isla ciudad pa construir y vender casas grandes, islas infectadas, misiones, tesoro, cultivos, cocina, vecino, tienda, recoger todo, avisos, modo foto, clima, sonidos y barcos por niveles. Y todo lo de antes: tu personaje camina dentro de la casita, toca un mueble pa usarlo, 🎨 Pintar y 🛋️ Decoración. Casita entera junta con sala-cocina, cuarto, baño y almacén, colores y muebles normalitos de época, isla el doble de grande y simétrica con 50 parcelas, animales, pesca, ciclones y defensas<br>288 islas bot en 24 zonas · 80 tipos de barco · Almacén con límite que crece · Ligero y offline 😂</p>
     </div></section>
   </main>
 
@@ -642,7 +646,7 @@ var NEW_SAILS = ["#ff7a59","#4fc3e8","#7fe0d4","#ff8ab0","#2b2b33","#57a773","#c
   BOTS.forEach(function(bot,i){ if(bot.zone==null){ bot.zone=0; bot.theme=bot.id; } bot.short=SHORT_OVERRIDE[bot.id]||bot.name.replace(/^(Isla|Puerto|Bahía|Cayo|Faro|Fortaleza|Palacio|Trono|Imperio|Arrecife|Nido|Isla|Puerto|Cayo)\s+(del\s+|de la\s+|de los\s+)?/,""); });
 })();
 
-var SHIP_CLASSES = ["Ligeros","Corsarios","De guerra","Legendarios","Titanes"];
+var SHIP_CLASSES = ["Ligeros","Corsarios","De guerra","Legendarios","Titanes","Colosos","Profundos","Celestes","Míticos","Supremos"];
 var SHIP_RAW = [
 ["bergantin","⛵","Bergantín","Rápido y barato pa empezar tu flota."],
 ["balandra","🛶","Balandra Veloz","Ligera, escurridiza y con vela latina."],
@@ -683,22 +687,81 @@ var SHIP_RAW = [
 ["acorazado_imperial","🏰","Acorazado Imperial","Castillos dobles y artillería imperial."],
 ["navio_apocalipsis","☄️","Navío Apocalipsis","Cinco palos y batería del fin del mundo."],
 ["galeon_eterno","♾️","Galeón Eterno","Leyenda viva de todos los mares."],
-["titan_mares","👑","Titán de los Mares","El barco definitivo de tu imperio."]
+["titan_mares","👑","Titán de los Mares","El barco definitivo de tu imperio."],
+["galeon_coloso","🗿","Galeón Coloso","Casco enorme y castillo de piedra."],
+["navio_montana","⛰️","Navío Montaña","Ancho y pesado, no lo mueve ni el huracán."],
+["acorazado_baluarte","🧱","Acorazado Baluarte","Murallas flotantes con cañones."],
+["galeon_centinela","🗼","Galeón Centinela","Faroles altos que vigilan cada mar."],
+["navio_muralla","🏯","Navío Muralla","Blindaje por bandas, sin huecos."],
+["acorazado_bastion","🛡️","Acorazado Bastión","Fortaleza móvil de la flota."],
+["galeon_vigia_mayor","🔭","Galeón Vigía Mayor","Ve al enemigo antes de que amanezca."],
+["navio_fortaleza_viva","🏰","Navío Fortaleza Viva","Castillos dobles sobre las olas."],
+["galeon_fosa_negra","🕳️","Galeón Fosa Negra","Negro profundo, salido de la fosa."],
+["navio_calamar_rey","🦑","Navío Calamar Rey","Tentáculos de proa que agarran barcos."],
+["acorazado_trinchera","🌊","Acorazado Trinchera","Casco bajo y duro como el fondo del mar."],
+["galeon_sirena_oscura","🧜","Galeón Sirena Oscura","Canta en la niebla y hunde al curioso."],
+["navio_perla_abisal","🦪","Navío Perla Abisal","Brillo de perla en la oscuridad total."],
+["acorazado_marea_negra","🌑","Acorazado Marea Negra","La marea que nadie quiere ver llegar."],
+["galeon_gusano_marino","🪱","Galeón Gusano Marino","Proa dentada de monstruo antiguo."],
+["navio_trono_hundido","👑","Navío Trono Hundido","El trono que el mar no pudo tragar."],
+["galeon_aurora","🌅","Galeón Aurora","Velas rosadas del primer amanecer."],
+["navio_cometa","☄️","Navío Cometa","Cola de fuego cruzando el cielo."],
+["acorazado_estrella_mayor","⭐","Acorazado Estrella Mayor","La estrella más grande de tu flota."],
+["galeon_luna_llena","🌕","Galeón Luna Llena","Blanco lunar, temido de noche."],
+["navio_via_lactea","🌌","Navío Vía Láctea","Polvo de estrellas en cada vela."],
+["acorazado_sol_naciente","☀️","Acorazado Sol Naciente","Dorado y cegador al salir el sol."],
+["galeon_nebulosa","🔮","Galeón Nebulosa","Morado cósmico, medio fantasma."],
+["navio_corona_celeste","👑","Navío Corona Celeste","Corona de estrellas sobre la popa."],
+["galeon_hidra","🐍","Galeón Hidra","Cabezas de serpiente en la proa."],
+["navio_quimera","🦁","Navío Quimera","Mitad león, mitad tormenta."],
+["acorazado_minotauro","🐂","Acorazado Minotauro","Cuernos de embestida y casco de toro."],
+["galeon_basilisco","🦎","Galeón Basilisco","Su mirada de proa paraliza flotas."],
+["navio_unicornio_negro","🦄","Navío Unicornio Negro","Cuerno negro y velas de medianoche."],
+["acorazado_grifo","🦅","Acorazado Grifo","Alas de águila y garras de león."],
+["galeon_serpiente_alada","🐉","Galeón Serpiente Alada","Alas enormes sobre un casco serpiente."],
+["navio_ave_fuego","🔥","Navío Ave de Fuego","Plumas de llama que nunca se apagan."],
+["galeon_emperador","🏯","Galeón Emperador","El palacio flotante del imperio."],
+["navio_rey_reyes","👑","Navío Rey de Reyes","Ante él se arrodillan los capitanes."],
+["acorazado_dios_pirata","🔱","Acorazado Dios Pirata","Tridente gigante y poder divino."],
+["galeon_infinito","♾️","Galeón Infinito","Nunca se hunde, nunca se rinde."],
+["navio_destino_final","⚖️","Navío Destino Final","La sentencia de todos los mares."],
+["acorazado_trono_supremo","🏰","Acorazado Trono Supremo","El trono supremo navega contigo."],
+["galeon_leyenda_maxima","⭐","Galeón Leyenda Máxima","La leyenda más grande jamás contada."],
+["navio_emperador_supremo","🔱","Navío Emperador Supremo","El barco supremo: 80 de 80, Capitán."]
 ];
-var SHIP_SAILS = ["#2e86ab","#7fe0d4","#f2d894","#57a773","#ff8a6b","#23202b","#c98a2e","#23202b","#cfd8dc","#8c5cf0","#ffd75e","#17171f","#8c2f39","#4a6b8a","#ffc93c","#eaf7ff","#146b6b","#e84e2e","#bfe6f5","#4a5568","#a63d40","#8c5cf0","#17171f","#2e9e6b","#d92038","#2e5cff","#ffae2e","#ff7a59","#fff3cf","#9fd3e8","#17171f","#146b6b","#35b6d9","#23202b","#ff6b2e","#f7f2e2","#5c2e8c","#3b2a5d","#8c5cf0","#ffd75e"];
-var SHIP_HULLS = ["#7a4b22","#96602e","#8a5a33","#6e4525","#7a4b22","#2e2620","#96602e","#5c3a1a","#7d8b91","#6e4525","#8a5a33","#23202b","#4a3428","#5c4630","#8a6420","#9aa39b","#315c52","#5c2e22","#7d9aa8","#3a3f4a","#6e2a2a","#5c4630","#1c1c22","#315c3a","#6e1a2a","#2a3a6e","#8a5a20","#8a4a3a","#b8a888","#6e8a9a","#23202b","#244a4a","#3a5a7a","#1c1c22","#7a3420","#8c8578","#4a2e5c","#2e1a3a","#4a2e6e","#6e5210"];
-var SHIP_ACCENTS = ["#ffc93c","#ffffff","#e84e2e","#ffd75e","#35b6d9","#e84e2e","#ffd75e","#ffc93c","#ffffff","#ffd75e","#e84e2e","#8c5cf0","#ffc93c","#bfe6f5","#fff3cf","#8c9aa0","#f2a7c3","#ffd75e","#ffffff","#ffd75e","#ff8a3d","#ffd75e","#8c5cf0","#b8f26d","#ffd75e","#bfe6f5","#7a2e12","#ffd75e","#ff8ab0","#ffffff","#8c5cf0","#7fe0d4","#ffd75e","#ffc93c","#ffd75e","#23202b","#ffd75e","#ff6b2e","#eaf7ff","#23202b"];
+var SHIP_SAILS = ["#2e86ab","#7fe0d4","#f2d894","#57a773","#ff8a6b","#23202b","#c98a2e","#23202b","#cfd8dc","#8c5cf0","#ffd75e","#17171f","#8c2f39","#4a6b8a","#ffc93c","#eaf7ff","#146b6b","#e84e2e","#bfe6f5","#4a5568","#a63d40","#8c5cf0","#17171f","#2e9e6b","#d92038","#2e5cff","#ffae2e","#ff7a59","#fff3cf","#9fd3e8","#17171f","#146b6b","#35b6d9","#23202b","#ff6b2e","#f7f2e2","#5c2e8c","#3b2a5d","#8c5cf0","#ffd75e","#8c9aa0","#b8a888","#a66a2c","#ffd75e","#5f6b73","#7d8b91","#4fc3e8","#c9930a","#23202b","#146b6b","#3a3f4a","#8c5cf0","#f2d5e8","#17171f","#2e9e6b","#23202b","#ff8ab0","#ff6b2e","#ffd75e","#f7f2e2","#3b2a5d","#ffae2e","#7b3fe4","#eaf7ff","#2e9e6b","#c98a2e","#8c5cf0","#b51f3a","#23202b","#ff8a3d","#57a773","#ff6b2e","#c9930a","#ffd75e","#35b6d9","#8c5cf0","#f7f2e2","#ffd75e"];
+var SHIP_HULLS = ["#7a4b22","#96602e","#8a5a33","#6e4525","#7a4b22","#2e2620","#96602e","#5c3a1a","#7d8b91","#6e4525","#8a5a33","#23202b","#4a3428","#5c4630","#8a6420","#9aa39b","#315c52","#5c2e22","#7d9aa8","#3a3f4a","#6e2a2a","#5c4630","#1c1c22","#315c3a","#6e1a2a","#2a3a6e","#8a5a20","#8a4a3a","#b8a888","#6e8a9a","#23202b","#244a4a","#3a5a7a","#1c1c22","#7a3420","#8c8578","#4a2e5c","#2e1a3a","#4a2e6e","#6e5210","#5f6b73","#6e5a42","#7a4a22","#5c4630","#4a4a52","#5c3a1a","#6e4525","#8a6420","#1c1c22","#244a4a","#2b2b33","#4a2e5c","#8c8578","#23202b","#315c3a","#1c1c22","#8a5a6e","#7a3420","#8a6420","#9aa39b","#2e1a3a","#8a5a20","#4a2e6e","#6e8a9a","#315c3a","#6e4525","#4a3428","#5c1a1a","#23202b","#7a4b22","#315c52","#6e2a1a","#6e5210","#5c4630","#3a5a7a","#4a2e5c","#8c8578","#6e5210"];
+var SHIP_ACCENTS = ["#ffc93c","#ffffff","#e84e2e","#ffd75e","#35b6d9","#e84e2e","#ffd75e","#ffc93c","#ffffff","#ffd75e","#e84e2e","#8c5cf0","#ffc93c","#bfe6f5","#fff3cf","#8c9aa0","#f2a7c3","#ffd75e","#ffffff","#ffd75e","#ff8a3d","#ffd75e","#8c5cf0","#b8f26d","#ffd75e","#bfe6f5","#7a2e12","#ffd75e","#ff8ab0","#ffffff","#8c5cf0","#7fe0d4","#ffd75e","#ffc93c","#ffd75e","#23202b","#ffd75e","#ff6b2e","#eaf7ff","#23202b","#ffd75e","#e84e2e","#ffd75e","#35b6d9","#ffc93c","#ffd75e","#ffffff","#ffd75e","#8c5cf0","#f2a7c3","#7fe0d4","#ff8ab0","#ffffff","#8c5cf0","#b8f26d","#ffd75e","#ffffff","#ffd75e","#ffffff","#8c5cf0","#ffd75e","#e84e2e","#bfe6f5","#ffd75e","#ffd75e","#ffc93c","#ffd75e","#ffffff","#bfe6f5","#ffd75e","#b8f26d","#ffd75e","#23202b","#23202b","#ffffff","#ffd75e","#8c5cf0","#23202b"];
 function shipRoundCost(n){ if(n<1000) return Math.round(n/5)*5; if(n<10000) return Math.round(n/10)*10; if(n<100000) return Math.round(n/100)*100; return Math.round(n/1000)*1000; }
 var FLEET = SHIP_RAW.map(function(raw,i){
-  var cost={wood:shipRoundCost(150*Math.pow(1.345,i)),gold:shipRoundCost(130*Math.pow(1.365,i))};
-  if(i>=2) cost.food=shipRoundCost(35*Math.pow(1.32,i-2));
-  if(i>=8) cost.gems=Math.max(5,Math.round(5*Math.pow(1.22,i-8)));
-  return {id:raw[0],icon:raw[1],name:raw[2],desc:raw[3],tier:i+1,cls:SHIP_CLASSES[Math.min(4,Math.floor(i/8))],
-    power:Math.round(6*Math.pow(1.30,i)),cost:cost,sail:SHIP_SAILS[i],hull:SHIP_HULLS[i],accent:SHIP_ACCENTS[i],
-    flag:SHIP_ACCENTS[i],masts:Math.min(5,1+Math.min(4,Math.floor(i/8))+(i%8===7?1:0)),rig:["square","lateen","triangle","mixed"][i%4],
-    size:0.62+i*0.016,beam:0.78+((i*37)%10)*0.055,length:0.86+((i*29)%10)*0.045,
-    cabin:Math.min(3,Math.floor(i/11)),cannons:1+Math.min(7,Math.floor(i/5)),
-    ornament:["skull","flag","lantern","ram","crown","dragon","wing","gem"][i%8],armor:i>=12};
+  var cost, power;
+  if(i<40){
+    cost={wood:shipRoundCost(150*Math.pow(1.345,i)),gold:shipRoundCost(130*Math.pow(1.365,i))};
+    if(i>=2) cost.food=shipRoundCost(35*Math.pow(1.32,i-2));
+    if(i>=8) cost.gems=Math.max(5,Math.round(5*Math.pow(1.22,i-8)));
+    power=Math.round(6*Math.pow(1.30,i));
+  } else {
+    /* 1.34: del 41 al 80 el precio y la fuerza suben poco a poco
+       (14-17% por estilo) pa no romper la economía ni las batallas */
+    var ex=i-39;
+    cost={wood:shipRoundCost(150*Math.pow(1.345,39)*Math.pow(1.16,ex)),
+          gold:shipRoundCost(130*Math.pow(1.365,39)*Math.pow(1.17,ex)),
+          food:shipRoundCost(35*Math.pow(1.32,37)*Math.pow(1.15,ex)),
+          gems:Math.max(5,Math.round(5*Math.pow(1.22,31)*Math.pow(1.12,ex)))};
+    power=Math.round(6*Math.pow(1.30,39)*Math.pow(1.14,ex));
+  }
+  return {id:raw[0],icon:raw[1],name:raw[2],desc:raw[3],tier:i+1,cls:SHIP_CLASSES[Math.min(9,Math.floor(i/8))],
+    power:power,cost:cost,sail:SHIP_SAILS[i],hull:SHIP_HULLS[i],accent:SHIP_ACCENTS[i],
+    flag:SHIP_ACCENTS[i],
+    masts:i<40?Math.min(5,1+Math.min(4,Math.floor(i/8))+(i%8===7?1:0)):(i%4===0?4:5),
+    rig:["square","lateen","triangle","mixed"][i%4],
+    size:i<40?0.62+i*0.016:1.244+(i-39)*0.006,beam:0.78+((i*37)%10)*0.055,length:0.86+((i*29)%10)*0.045,
+    cabin:Math.min(3,Math.floor(i/11)),
+    cannons:i<40?1+Math.min(7,Math.floor(i/5)):8+Math.floor((i-40)/8),
+    ornament:i<40?["skull","flag","lantern","ram","crown","dragon","wing","gem"][i%8]
+      :["tentacle","volcano","ice","star","moon","wave","trident","phoenix",
+        "skull","crown","dragon","wing","gem","lantern","ram","flag"][(i-40)%16],
+    armor:i>=12};
 });
 function fleetDef(id){ return FLEET.filter(function(x){return x.id===id;})[0]; }
 var MISSIONS = [
@@ -2498,11 +2561,125 @@ function objective(){
   if(!hasType("torre")&&!hasType("defensas")) return "Construye la Torre 🗼 pa pegar más duro";
   if(!S.fleet.length) return "Compra tu primer barco en Flota ⛵ pa sumar poder";
   if(!dailyClaimed121()) return "Recoge tu recompensa diaria en Eventos 🎉 · Día "+ensureDaily121().streak+" de racha";
-  return "Saquea las 288 islas en 24 zonas, compra entre 40 barcos y vuélvete leyenda 🏴‍☠️";
+  return "Saquea las 288 islas en 24 zonas, compra entre 80 barcos y vuélvete leyenda 🏴‍☠️";
 }
 function hasType(t){ return PLOTS.some(function(p){ var b=S.plots[p.id]; return b && b.type===t; }); }
 
-function renderPlots(){ updateCollectAll(); }
+/* 1.34: Mejorar todo edificios, parcial con los materiales que
+   alcancen. Se simula primero (resumen) y solo se paga al confirmar.
+   Sube primero los edificios de nivel más bajo y, a igual nivel, el
+   más barato; varios niveles de un toque si alcanza. Los que están
+   en obra o rotos por el ciclón se saltan y se dice en el resumen. */
+function upgradeAllPlan134(){
+  var sim={}, left={wood:S.res.wood,gold:S.res.gold,food:S.res.food,gems:S.res.gems};
+  var ready=[], building=0, damaged=0;
+  PLOTS.forEach(function(p){ var b=S.plots[p.id]; if(!b) return;
+    if(isBuilding(b)){ building++; return; }
+    if(b.dmg123){ damaged++; return; }
+    sim[p.id]=b.level; ready.push(p); });
+  var levels=0, cost={}, per={};
+  function total(c){ var t=0; Object.keys(c).forEach(function(k){ t+=c[k]; }); return t; }
+  function afford(c){ return Object.keys(c).every(function(k){ return left[k]>=c[k]; }); }
+  for(var guard=0; guard<20000; guard++){
+    var cands=ready.map(function(p){
+      var c=upgradeCost(S.plots[p.id].type, sim[p.id]);
+      return {p:p, cost:c, lv:sim[p.id], tot:total(c)};
+    }).sort(function(a,b){ return a.lv-b.lv || a.tot-b.tot; });
+    var pick=null;
+    for(var i=0;i<cands.length;i++){ if(afford(cands[i].cost)){ pick=cands[i]; break; } }
+    if(!pick) break;
+    Object.keys(pick.cost).forEach(function(k){
+      left[k]-=pick.cost[k]; cost[k]=(cost[k]||0)+pick.cost[k]; });
+    sim[pick.p.id]++; levels++;
+    per[pick.p.id]=(per[pick.p.id]||0)+1;
+  }
+  var cheapest=null;
+  ready.forEach(function(p){
+    var c=upgradeCost(S.plots[p.id].type, sim[p.id]);
+    if(!cheapest || total(c)<total(cheapest)) cheapest=c;
+  });
+  var maxTime=0;
+  Object.keys(per).forEach(function(id){
+    maxTime=Math.max(maxTime, 8+sim[id]*6);
+  });
+  return {levels:levels, buildings:Object.keys(per).length, cost:cost,
+    left:left, per:per, sim:sim, ready:ready.length,
+    building:building, damaged:damaged, cheapest:cheapest, maxTime:maxTime};
+}
+function upgradeAllReason134(plan){
+  if(!plan.ready && !plan.building && !plan.damaged)
+    return "Todavía no tienes edificios construidos, Capitán.";
+  if(!plan.ready)
+    return "Todos tus edificios están en obra o rotos: espera a que terminen o repáralos primero.";
+  var miss=plan.cheapest?Object.keys(plan.cheapest)
+    .filter(function(k){ return S.res[k]<plan.cheapest[k]; })
+    .map(function(k){ return RES[k].icon+" "+fmt(plan.cheapest[k]-S.res[k]); }):[];
+  return "No te alcanza ni pa la mejora más barata"+(miss.length?": te falta "+miss.join(" · "):"")+".";
+}
+var upgradeBtnCache134="";
+function updateUpgradeAll134(){
+  var btn=$("upgradeall134"); if(!btn) return;
+  var key=[S.res.wood,S.res.gold,S.res.food].join(",")+"|"+
+    PLOTS.map(function(p){ var b=S.plots[p.id];
+      return b?b.type+":"+b.level+":"+(b.endsAt?1:0)+":"+(b.dmg123?1:0):"-"; }).join(",");
+  if(key===upgradeBtnCache134) return;
+  upgradeBtnCache134=key;
+  var plan=upgradeAllPlan134();
+  btn.classList.toggle("grey134", plan.levels===0);
+  btn.textContent = plan.levels>0
+    ? "📈 Mejorar todo · "+plan.levels+" nivel"+(plan.levels===1?"":"es")
+    : "📈 Mejorar todo · sin materiales";
+}
+function openUpgradeAll134(){
+  var plan=upgradeAllPlan134();
+  var rows=Object.keys(plan.per).map(function(id){
+    var b=S.plots[id], d=BUILDINGS[b.type];
+    return '<div class="costrow"><span class="cost">'+d.icon+" "+d.name+
+      " · Nv "+b.level+" → "+plan.sim[id]+" (+"+plan.per[id]+")</span></div>";
+  }).join("");
+  var skip=(plan.building||plan.damaged)
+    ? '<p>⏳ Se saltan '+(plan.building+plan.damaged)+' edificio(s): '+
+      plan.building+' en obra · '+plan.damaged+' roto(s) por el ciclón.</p>' : "";
+  openSheet('<div class="sheethead"><div class="bigic">📈</div><div><h3>Mejorar todo · edificios</h3>'
+    + '<p style="margin:0">Parcial: sube con los materiales que te alcancen, sin bloquear.</p></div></div>'
+    + (plan.levels>0
+      ? '<p>Suben <b>'+plan.levels+' nivel'+(plan.levels===1?"":"es")+'</b> en <b>'+plan.buildings+
+        ' edificio'+(plan.buildings===1?"":"s")+'</b>, primero los de nivel más bajo.<br>'
+        + 'Cuesta: <b>'+lootText(plan.cost)+'</b><br>'
+        + 'Tienes: 🪵 '+fmt(S.res.wood)+' · 🪙 '+fmt(S.res.gold)+' · 🍖 '+fmt(S.res.food)+'<br>'
+        + 'Te quedan: 🪵 '+fmt(plan.left.wood)+' · 🪙 '+fmt(plan.left.gold)+' · 🍖 '+fmt(plan.left.food)+'<br>'
+        + '⏳ Tardan en paralelo, el más lento unos <b>'+plan.maxTime+'s</b>.</p>'
+        + rows
+      : '<p>⚠️ <b>'+upgradeAllReason134(plan)+'</b></p>'
+        + '<p>Tienes: 🪵 '+fmt(S.res.wood)+' · 🪙 '+fmt(S.res.gold)+' · 🍖 '+fmt(S.res.food)+'</p>')
+    + skip
+    + '<div class="sheetbtns">'
+    + '<button class="btn wide" id="upgradeallgo134" '+(plan.levels>0?"":"disabled")+'>'
+    + (plan.levels>0 ? "✅ Sí, mejorar "+plan.levels+" nivel"+(plan.levels===1?"":"es")
+                     : "📈 Mejorar todo · sin materiales")+'</button>'
+    + '<button class="btn ghost wide" style="color:#5c4630;border-color:#cbb27e;background:#fff" onclick="document.getElementById(\'shade\').click()">Cancelar</button>'
+    + '</div>');
+  var go=$("upgradeallgo134");
+  if(go) go.addEventListener("click", function(){
+    var fresh=upgradeAllPlan134(); /* recalcular: nada se cobra dos veces */
+    if(fresh.levels===0){ toast("⚠️ "+upgradeAllReason134(fresh)); closeSheet(); renderAll(); return; }
+    pay(fresh.cost);
+    Object.keys(fresh.per).forEach(function(id){
+      var b=S.plots[id]; if(!b) return;
+      b.level=fresh.sim[id];
+      var t=8+b.level*6;
+      b.endsAt=Date.now()+t*1000; b.totalMs=t*1000; b.leftMs=t*1000;
+    });
+    sysCounter("build", fresh.levels);
+    sndBuild(); buzz(60);
+    toast("📈 Mejoraste "+fresh.levels+" nivel"+(fresh.levels===1?"":"es")+
+      " en "+fresh.buildings+" edificio"+(fresh.buildings===1?"":"s")+
+      " · "+lootText(fresh.cost));
+    upgradeBtnCache134="";
+    save(); closeSheet(); renderAll();
+  });
+}
+function renderPlots(){ updateCollectAll(); updateUpgradeAll134(); }
 function totalStored(){ var t=0;
   PLOTS.forEach(function(p){ var b=S.plots[p.id]; if(b && !b.endsAt) t += Math.floor(b.stored||0); });
   return t; }
@@ -2510,7 +2687,9 @@ function updateCollectAll(){
   var t = totalStored(), btn = $("collectall");
   btn.classList.toggle("on", t >= 5);
   btn.textContent = "🧺 Recoger todo +" + fmt(t);
+  updateUpgradeAll134();
 }
+$("upgradeall134").addEventListener("click", function(){ buzz(30); openUpgradeAll134(); });
 
 function botState(bot){
   var st = S.bots[bot.id] || {wins:0, cooldownUntil:0};
@@ -2701,13 +2880,41 @@ function eventsReady(){
   if(now >= S.boostAt && now >= S.boostUntil) return true;
   return MISSIONS.some(function(m){ return !S.claimed[m.id] && missionProgress(m) >= m.goal; }) || sysClaimReady();
 }
+/* 1.34: el cofre da su premio de siempre MÁS el 10% de tus
+   materiales actuales (madera, oro, comida y diamantes), con las
+   cantidades escritas antes de abrirlo y al abrirlo. */
+function chestBase134(){
+  var rw=sysReward({gems:8,gold:180,wood:120,food:120});
+  Object.keys(rw).forEach(function(k){
+    rw[k]=Math.round(rw[k]*(1+Math.min(0.5,buildingLevel("faro")*0.05))); });
+  return rw;
+}
+function chestTen134(){
+  var out={};
+  ["wood","gold","food","gems"].forEach(function(k){
+    out[k]=Math.floor((S.res[k]||0)*0.10); });
+  return out;
+}
+function chestReward134(){
+  var base=chestBase134(), ten=chestTen134(), total={};
+  ["wood","gold","food","gems"].forEach(function(k){
+    total[k]=(base[k]||0)+(ten[k]||0); });
+  return {base:base, ten:ten, total:total};
+}
+function chestText134(){
+  var r=chestReward134();
+  return 'Premio del cofre: <b>'+lootText(r.base)+'</b><br>'
+    + '➕ <b>10% de tus materiales actuales</b> '
+    + '(🪵 '+fmt(S.res.wood)+' · 🪙 '+fmt(S.res.gold)+' · 🍖 '+fmt(S.res.food)+' · 💎 '+fmt(S.res.gems)+'):<br>'
+    + '<b>'+lootText(r.ten)+'</b><br>'
+    + '🎁 Total al abrir: <b>'+lootText(r.total)+'</b>';
+}
 function renderEvents(){
   var now = Date.now(), html = '<p class="lead">'+difficultyDef().icon+' Dificultad <b>'+difficultyDef().name+'</b>: recompensas <b>'+diffRewardText119()+'</b> en cofres y misiones.</p>';
   html += dailyCard121();
   var chestCd = Math.max(0, Math.ceil((S.chestAt-now)/1000));
-  var chestRw=sysReward({gems:8,gold:180,wood:120,food:120}); Object.keys(chestRw).forEach(function(k){chestRw[k]=Math.round(chestRw[k]*(1+Math.min(0.5,buildingLevel("faro")*0.05)));});
   html += '<div class="card"><h3>🎁 Cofre del tesoro</h3>'
-    + '<p>Un cofre llega a la playa cada <b>2 minutos</b> con premio grande que crece con tu imperio: <b>'+lootText(chestRw)+'</b>.</p>'
+    + '<p>Un cofre llega a la playa cada <b>2 minutos</b>. <span id="chesttext134">'+chestText134()+'</span></p>'
     + '<button class="btn wide" id="chestbtn" '+(chestCd>0?"disabled":"")+'>'
     + (chestCd>0 ? "⏳ Llega en "+chestCd+"s" : "🎁 Abrir cofre")+'</button></div>';
   var boostCd = Math.max(0, Math.ceil((S.boostAt-now)/1000));
@@ -2726,8 +2933,14 @@ function renderEvents(){
   }).join("");
   $("eventlist").innerHTML = html;
   var cb = $("chestbtn"); if(cb) cb.addEventListener("click", function(){
-    var rw=sysReward({gems:8,gold:180,wood:120,food:120}); Object.keys(rw).forEach(function(k){rw[k]=Math.round(rw[k]*(1+Math.min(0.5,buildingLevel("faro")*0.05)));}); gainRes(rw); S.chestAt = Date.now()+120000;
-    sndCoin(); buzz(50); toast("🎁 ¡Cofre abierto! "+lootText(rw)); save(); renderAll();
+    var r=chestReward134(), gained=gainRes(r.total);
+    S.chestAt = Date.now()+120000;
+    var cut=["wood","gold","food","gems"].some(function(k){ return gained[k]<r.total[k]; });
+    sndCoin(); buzz(50);
+    toast("🎁 ¡Cofre abierto! +"+lootText(gained)+
+      " (10% de tus materiales: +"+lootText(r.ten)+")"+
+      (cut?" · ⚠️ Almacén lleno: no cupo todo, sube el Almacén":""));
+    save(); renderAll();
   });
   var tt2=$("tradetimer");
   if(tt2 && $("tradeview").classList.contains("on")){
@@ -2808,16 +3021,16 @@ function renderFleet(){
   } else {
     html += '<div class="fleetcard"><p>⚓ Todavía navegas solo con el Perla Negra. El Bergantín es el primer paso: se verá en 3D junto a él.</p></div>';
   }
-  html += '<h2 class="fleethead">🚢 Catálogo · 40 tipos de barco</h2>'
+  html += '<h2 class="fleethead">🚢 Catálogo · 80 tipos de barco</h2>'
     + '<p class="lead">Precios de progresión larga: cada tipo pega más, cuesta más y el repetido sube de precio. Desliza pa verlos todos.</p>';
   SHIP_CLASSES.forEach(function(cls,ci){
-    html += '<h2 class="fleethead">'+["⛵","🏴‍☠️","💣","⭐","👑"][ci]+' '+cls+' ('+(ci*8+1)+'–'+(ci*8+8)+')</h2><div class="fleetgrid">';
+    html += '<h2 class="fleethead">'+["⛵","🏴‍☠️","💣","⭐","👑","🗿","🦑","🌌","🐉","🔱"][ci]+' '+cls+' ('+(ci*8+1)+'–'+(ci*8+8)+')</h2><div class="fleetgrid">';
     html += FLEET.slice(ci*8,ci*8+8).map(function(def){
       var cost=fleetCost(def), owned=S.fleet.filter(function(f){return f.type===def.id;}).length;
       return '<div class="fleetcard"><canvas class="shipmini" data-shipmini="'+def.id+'" width="220" height="150"></canvas>'
         + '<h3>'+def.tier+'. '+def.icon+' '+def.name+'</h3>'
         + '<p>'+def.desc+'<br>⚔️ <b>+'+fmt(def.power)+'</b> por nivel · '+def.masts+' palo'+(def.masts>1?'s':'')+(owned?' · <span class="ownedtag">Tienes '+owned+'</span>':'')+'<br>Precio: <b>'+lootText(cost)+'</b></p>'
-        + '<button class="btn wide" data-buyfleet="'+def.id+'" '+(canAfford(cost)?"":"disabled")+'>🚢 Comprar</button></div>';
+        + '<button class="btn wide" data-buyfleet="'+def.id+'" '+((canAfford(cost)&&S.fleet.length<80)?"":"disabled")+'>'+(S.fleet.length>=80?"🚢 Flota llena (80)":"🚢 Comprar")+'</button></div>';
     }).join("") + '</div>';
   });
   el.innerHTML=html;
@@ -2832,7 +3045,9 @@ function renderFleet(){
   Array.prototype.forEach.call(el.querySelectorAll("[data-buyfleet]"),function(b){
     b.addEventListener("click",function(){
       var def=fleetDef(b.getAttribute("data-buyfleet"));
-      var cost=fleetCost(def); if(!canAfford(cost)) return;
+      var cost=fleetCost(def);
+      if(S.fleet.length>=80){ buzz(60); toast("🚢 Flota llena: 80 barcos es el máximo, vende o desguaza uno primero"); return; }
+      if(!canAfford(cost)) return;
       pay(cost); S.fleet.push({type:def.id,level:1});
       sndBuild(); buzz(60); toast("🚢 ¡"+def.name+" unido a tu flota! Poder ⚔️ "+fmt(shipPower()));
       save(); renderAll();
@@ -3485,6 +3700,8 @@ function updateTimers(now){
     el.disabled = cd > 0 || allied;
     el.textContent = allied ? "🤝 Aliado" : (cd > 0 ? "⏳ "+cd+"s" : "⚔️ Atacar");
   });
+  var ct134 = $("chesttext134");
+  if(ct134) ct134.innerHTML = chestText134();
   var cb = $("chestbtn");
   if(cb){ var ccd = Math.max(0, Math.ceil((S.chestAt-now)/1000));
     cb.disabled = ccd > 0;
@@ -3766,6 +3983,50 @@ function ship3(x,y,z,scale,yaw,opts,t){
       sph3(2.78*len,1.8,-0.13,0.06,"#ffd75e"); sph3(2.78*len,1.8,0.13,0.06,"#ffd75e");
     }
     if(ornament==="gem") sph3(2.35*len,1.45,0,0.24,accent,1.25,8);
+    if(ornament==="tentacle"){
+      tube3([2.2*len,0.9,-0.35*beam],[2.95*len,1.5,-0.75*beam],0.13,sail,7);
+      tube3([2.2*len,0.9,0.35*beam],[2.95*len,1.5,0.75*beam],0.13,sail,7);
+      sph3(2.98*len,1.55,-0.78*beam,0.17,accent,1,7);
+      sph3(2.98*len,1.55,0.78*beam,0.17,accent,1,7);
+      sph3(2.5*len,1.35,0,0.26,sail,0.95,8);
+    }
+    if(ornament==="volcano"){
+      cone3(-1.9*len,1.95+cabin*0.42,0,0.42,0.75,"#5c2e22",8);
+      sph3(-1.9*len,2.42+cabin*0.42,0,0.2,"#ff6b2e",0.7,8);
+      sph3(-1.9*len,2.78+cabin*0.42,0,0.16,"#ffd75e",0.8,7);
+    }
+    if(ornament==="ice"){
+      cone3(2.45*len,1.35,0,0.3,0.95,"#bfe6f5",6);
+      cone3(2.2*len,1.2,-0.35*beam,0.2,0.65,"#eaf7ff",6);
+      cone3(2.2*len,1.2,0.35*beam,0.2,0.65,"#eaf7ff",6);
+    }
+    if(ornament==="star"){
+      sph3(2.5*len,1.65,0,0.3,"#ffd75e",1,8);
+      for(i=0;i<6;i++){ var sa=i/6*Math.PI*2;
+        cone3(2.5*len,1.65+Math.sin(sa)*0.42,Math.cos(sa)*0.42,0.1,0.34,"#ffc93c",5); }
+    }
+    if(ornament==="moon"){
+      sph3(-2.45*len,2.05+cabin*0.3,0,0.34,"#f7f2e2",1,9);
+      sph3(-2.32*len,2.14+cabin*0.3,0.14,0.28,hull,1,9);
+    }
+    if(ornament==="wave"){
+      tube3([1.9*len,0.75,-0.8*beam],[2.7*len,1.65,-0.8*beam],0.16,sail,7);
+      tube3([1.9*len,0.75,0.8*beam],[2.7*len,1.65,0.8*beam],0.16,sail,7);
+      sph3(2.72*len,1.7,-0.8*beam,0.2,"#eaf7ff",0.85,7);
+      sph3(2.72*len,1.7,0.8*beam,0.2,"#eaf7ff",0.85,7);
+    }
+    if(ornament==="trident"){
+      tube3([2.35*len,0.9,0],[3.15*len,1.9,0],0.07,"#c9930a",7);
+      tube3([3.05*len,1.72,-0.34],[3.35*len,2.25,-0.42],0.055,"#ffd75e",6);
+      tube3([3.12*len,1.82,0],[3.42*len,2.38,0],0.055,"#ffd75e",6);
+      tube3([3.05*len,1.72,0.34],[3.35*len,2.25,0.42],0.055,"#ffd75e",6);
+    }
+    if(ornament==="phoenix"){
+      face3([[-0.2,1.2,-0.7*beam],[-1.45*len,2.6,-1.7*beam],[0.8*len,1.45,-0.8*beam]],"#ff6b2e");
+      face3([[-0.2,1.2,0.7*beam],[0.8*len,1.45,0.8*beam],[-1.45*len,2.6,1.7*beam]],"#ff6b2e");
+      sph3(2.5*len,1.6,0,0.24,"#ff8a3d",0.95,8);
+      cone3(2.78*len,1.62,0,0.1,0.4,"#ffd75e",6);
+    }
     if(ornament==="wing"){
       face3([[-0.2,1.15,-0.75*beam],[-1.25*len,2.15,-1.55*beam],[0.75*len,1.35,-0.8*beam]],sail);
       face3([[-0.2,1.15,0.75*beam],[0.75*len,1.35,0.8*beam],[-1.25*len,2.15,1.55*beam]],sail);
@@ -5025,7 +5286,7 @@ window.__I3={cams:{island:CAM_ISLAND,map:CAM_MAP,ship:CAM_SHIP},
   setMapSel:function(id){ mapSel3=id; var b=BOTS.filter(function(x){return x.id===id;})[0]; if(b){ mapZone3=b.zone||0; S.mapZone=mapZone3; } },
   setZone:function(z){ mapZone3=Math.max(0,Math.min(23,z)); S.mapZone=mapZone3; var f=zoneBots(mapZone3)[0]; if(f) mapSel3=f.id; renderAll(); },
   bots:BOTS,fleet:FLEET,zones:ZONES,battleHit:battleHit3,sysAction:sysAction,renderSystems:renderSystems,setSysCat:function(c){sysCat=c;renderSystems();},botState:botState,shipPower:shipPower,prodMult:prodMult,defenseScore:defenseScore,startBattle:startBattle,renderAll:renderAll,switchView:switchView,personality:botPersonality,buildings:BUILDINGS,
-  state:function(){ return S; },v18:v18,weather:weather18,formation:formation18,mainDmg:mainDmg115,customPower:customPower18,mainShip:mainShip118,mainShipBonus:mainShipBonus118,setMainShip:setMainShip118,empireCode:empireCode18,parseEmpireCode:parseEmpireCode18,leagueTable:leagueTable18,bountyList:bountyList18,bossInfo:bossInfo18,mystery:mystery18,daily121:ensureDaily121,claimDaily121:claimDaily121,dailyClaimed121:dailyClaimed121,vida123:vida123,openVida123:openVida123,openHouse123:openHouse123,openFishing123:openFishing123,resCap123:resCap123,vidaTick123:vidaTick123,repairPlot123:repairPlot123,defenseScore:defenseScore};
+  state:function(){ return S; },v18:v18,weather:weather18,formation:formation18,mainDmg:mainDmg115,customPower:customPower18,mainShip:mainShip118,mainShipBonus:mainShipBonus118,setMainShip:setMainShip118,empireCode:empireCode18,parseEmpireCode:parseEmpireCode18,leagueTable:leagueTable18,bountyList:bountyList18,bossInfo:bossInfo18,mystery:mystery18,daily121:ensureDaily121,claimDaily121:claimDaily121,dailyClaimed121:dailyClaimed121,vida123:vida123,openVida123:openVida123,openHouse123:openHouse123,openFishing123:openFishing123,resCap123:resCap123,fleet:FLEET,fleetDef:fleetDef,upgradeAllPlan134:upgradeAllPlan134,chestReward134:chestReward134,vidaTick123:vidaTick123,repairPlot123:repairPlot123,defenseScore:defenseScore};
 
 
 /* ================= 1.23 · Vida en la isla =================
@@ -6629,7 +6890,7 @@ renderAll();
     "⚓ El Almacén impulsa la producción de toda tu isla.",
     "🤝 Un aliado suma poder y paga mejor en el mercado.",
     "📈 En Comercio, las ofertas cambian cada 8 minutos.",
-    "🚢 Hay 40 tipos de barco: cada uno se ve distinto en 3D.",
+    "🚢 Hay 80 tipos de barco: cada uno se ve distinto en 3D, con su adorno propio.",
     "🗺️ 288 islas en 24 zonas: arrastra el mapa y haz zoom."];
   var DUR = 2800, t0 = performance.now(), lastTip = -1, done = false;
   function frame(now){
@@ -7591,7 +7852,7 @@ function applyPhotoFilter131(){
   +"border:2px solid #f2e3ff;border-radius:99px;padding:10px 14px;"
   +"box-shadow:0 5px 0 #4a1e5c,0 10px 18px rgba(0,0,0,.4);min-height:44px}"
   +"body.photomode131 #nav,body.photomode131 header,body.photomode131 #vidabtn123,"
-  +"body.photomode131 #mundobtn131,body.photomode131 #collectall,body.photomode131 .cambtns,"
+  +"body.photomode131 #mundobtn131,body.photomode131 #collectall,body.photomode131 #upgradeall134,body.photomode131 .cambtns,"
   +"body.photomode131 .camh,body.photomode131 #vidaalert123{display:none!important}";
  document.head.appendChild(st);
  var sea=$("sea");
